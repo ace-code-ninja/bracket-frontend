@@ -1,0 +1,34 @@
+{
+  "plugins": [
+    "prettier-plugin-tailwindcss",
+    "@trivago/prettier-plugin-sort-imports"
+  ],
+  "singleQuote": true,
+  "printWidth": 80,
+  "tabWidth": 2,
+  "trailingComma": "es5",
+  "semi": true,
+  "requirePragma": false,
+  "arrowParens": "always",
+  "jsxSingleQuote": true,
+
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true,
+  "importOrder": [
+    "^react$",
+    "<THIRD_PARTY_MODULES>",
+    "^@/analytics/",
+    "^@/api/",
+    "^@/assets/",
+    "^@/components/",
+    "^@/config/",
+    "^@/enums/",
+    "^@/elements/",
+    "^@/hooks/",
+    "^@/lib/",
+    "^@/store/",
+    "^@/utils/",
+    "^@/",
+    "^[./]"
+  ]
+}

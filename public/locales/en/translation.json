@@ -1,0 +1,66 @@
+{
+  "cancel": "cancel",
+  "friendsLeagues": {
+    "challengeYourFriends": "Challenge your friends",
+    "createPrivateLeaderboard": "Join and create pools to compete against your friends, family and coworkers!",
+    "joinLeague": "Join a Pool",
+    "createNewLeague": "Create New Pool",
+    "receivedInvite": "Received an invite? Join using your PIN you received",
+    "joinFriendLeague": "JOIN A FRIENDS POOL",
+    "enterPIN": "Enter the 6-digit PIN you received from the pool creator",
+    "createFriendLeague": "CREATE A FRIENDS POOL",
+    "friendsLeagueName": "Friends pool name must be a minimum of 4 characters and a maximum of 18 characters",
+    "enterName": "Enter Name",
+    "createLeague": "Create Pool",
+    "viewLeague": "View Pool",
+    "success": "SUCCESS",
+    "playOn": "Play On!",
+    "showThisPINToInviteFriends": "Show this PIN to invite friends to your private pool",
+    "youCanAlwaysShareYourCode": "You can always share your code with friends later on from each pool.",
+    "shareBtnText": "Share",
+    "copyBtnText": "Copy",
+    "deleteLeagueConfirmation": "To delete {{league_name}}, please confirm below.",
+    "leaveLeagueConfirmation": "Please confirm you would like to leave from this friends leaderboard?",
+    "allFriendsWillBeRemoved": "All players in this pool can join or create new pool, if desired. You can join up to 10 pools.",
+    "permanentlyDelete": "Permanently Delete",
+    "leaveLeague": "Leave Pool",
+    "youAreTryingToCreateNameAlreadyUsed": "You are trying to create a pool under a name that is already used.",
+    "youCanJoinOrCreate10Leagues": "You can join or create up to 10 pools"
+  },
+  "joinLeague": {
+    "error": {
+      "title": "Error joining pool",
+      "message": "Something went wrong. Please try again later."
+    },
+    "success": {
+      "title": "Success!",
+      "message": "You have successfully joined the pool!"
+    }
+  },
+  "leaderboard": {
+    "leaderboard": "Leaderboard",
+    "rank": "Rank",
+    "user": "User",
+    "FRPoints": "FR",
+    "SRPoints": "SR",
+    "S16Points": "S16",
+    "EEPoints": "EE",
+    "FFPoints": "FF",
+    "CHPoints": "CH",
+    "pts": "Pts",
+    "noLeaderBoard": {
+      "title": "Leaderboard",
+      "todayMessage": "Looks like no one has played today yet. Come back tomorrow to see your ranking!",
+      "weekMessage": "Looks like no one has played this week yet. Come back tomorrow to see your ranking!",
+      "monthMessage": "Looks like no one has played this month yet. Come back tomorrow to see your ranking!",
+      "seasonMessage": "Looks like no one has played this season yet. Come back tomorrow to see your ranking!",
+      "goToLobby": "Go to lobby"
+    }
+  },
+  "shareJoinLeague": {
+    "error": {
+      "codeLength": "Code must be 6 digits long",
+      "codeLengthDescription": "Please enter the 6 digit code that was sent to you by the pool creator"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+export enum ApiTagsEnum {
+  LEADERBOARD = 'LEADERBOARD',
+  MATCHES = 'MATCHES',
+  USER_SELECTIONS = 'USER_SELECTIONS',
+}

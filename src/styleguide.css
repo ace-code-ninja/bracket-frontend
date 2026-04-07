@@ -1,0 +1,158 @@
+/* Heading Styles - Semantic HTML elements */
+h1 {
+  font-family: 'Archivo', sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+h2 {
+  font-family: 'Archivo', sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+}
+
+h4 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+}
+
+h5 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+}
+
+h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+}
+
+p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+/* Utility Classes - Apply to any element */
+@layer utilities {
+  .heading-1 {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 900;
+    font-style: italic;
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 640px) {
+    .heading-1 {
+      font-size: 3.052rem;
+    }
+  }
+
+  .heading-2 {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 900;
+    font-style: italic;
+    font-size: 1.75rem;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 640px) {
+    .heading-2 {
+      font-size: 2.441rem;
+    }
+  }
+
+  .heading-3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 640px) {
+    .heading-3 {
+      font-size: 1.953rem;
+    }
+  }
+
+  .heading-4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 640px) {
+    .heading-4 {
+      font-size: 1.563rem;
+    }
+  }
+
+  .heading-5 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.125rem;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 640px) {
+    .heading-5 {
+      font-size: 1.25rem;
+    }
+  }
+
+  .heading-6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 0.75rem;
+    line-height: 1.2;
+  }
+
+  @media (min-width: 640px) {
+    .heading-6 {
+      font-size: 0.8rem;
+    }
+  }
+}
+
+/* Color Classes */
+:root {
+  --color-white: #fafafa;
+  --color-black: #000000;
+  --color-primary: #173eff;
+  --color-success: #c0e700;
+  --color-error: #ff3e1c;
+}
+
+:root[data-theme='dark'] {
+  --color-white: #fafafa;
+  --color-black: #000000;
+  --color-primary: #4f6cff;
+  --color-success: #c0e700;
+  --color-error: #ff5638;
+}
+
+.white {
+  color: var(--color-white);
+}
+
+.black {
+  color: var(--color-black);
+}
+
+.primary {
+  color: var(--color-primary);
+}
+
+.success {
+  color: var(--color-success);
+}
+
+.error {
+  color: var(--color-error);
+}
